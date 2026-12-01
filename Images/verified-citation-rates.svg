@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="155" viewBox="0 0 800 155">
+<rect width="800" height="155" fill="white"/>
+<text x="20" y="33" font-family="sans-serif" font-size="21" fill="#172c3d">Citation share within recorded gender groups</text>
+<text x="20" y="72" font-family="sans-serif" font-size="16">F</text>
+<rect x="160" y="54" width="315" height="25" fill="#28647e"/>
+<text x="487" y="72" font-family="sans-serif" font-size="16">62.9%</text>
+<text x="20" y="112" font-family="sans-serif" font-size="16">M</text>
+<rect x="160" y="94" width="350" height="25" fill="#28647e"/>
+<text x="522" y="112" font-family="sans-serif" font-size="16">70.0%</text>
+</svg>

@@ -2,12 +2,12 @@
 <rect width="800" height="195" fill="white"/>
 <text x="20" y="33" font-family="sans-serif" font-size="21" fill="#172c3d">Recorded violation outcomes</text>
 <text x="20" y="72" font-family="sans-serif" font-size="16">Citation</text>
-<rect x="160" y="54" width="530" height="25" fill="#28647e"/>
-<text x="702" y="72" font-family="sans-serif" font-size="16">6,716</text>
+<rect x="160" y="54" width="500" height="25" fill="#28647e"/>
+<text x="672" y="72" font-family="sans-serif" font-size="16">6,716</text>
 <text x="20" y="112" font-family="sans-serif" font-size="16">Warning</text>
-<rect x="160" y="94" width="230" height="25" fill="#28647e"/>
-<text x="402" y="112" font-family="sans-serif" font-size="16">2,919</text>
+<rect x="160" y="94" width="217" height="25" fill="#28647e"/>
+<text x="389" y="112" font-family="sans-serif" font-size="16">2,919</text>
 <text x="20" y="152" font-family="sans-serif" font-size="16">ESERO</text>
-<rect x="160" y="134" width="19" height="25" fill="#28647e"/>
-<text x="191" y="152" font-family="sans-serif" font-size="16">245</text>
+<rect x="160" y="134" width="18" height="25" fill="#28647e"/>
+<text x="190" y="152" font-family="sans-serif" font-size="16">245</text>
 </svg>

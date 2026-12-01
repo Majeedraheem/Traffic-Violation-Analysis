@@ -6,7 +6,7 @@ How were traffic enforcement records classified, and what can this sample suppor
 
 ## What I built
 
-The original project explored recorded outcomes, driver attributes, time patterns, and classification using pandas, visualization libraries, and scikit-learn. The commented verification script rebuilds the outcome and date charts directly from the checked-in CSV.
+The original project explored recorded outcomes, driver attributes, time patterns, and classification using pandas, visualization libraries, and scikit-learn. The commented verification script rebuilds all four charts directly from the checked-in CSV.
 
 ## What I found
 
@@ -22,9 +22,21 @@ Stop dates span **January 1, 2012 through December 3, 2016**. The sample contain
 
 ![Recorded rows by year of stop](Images/verified-years.svg)
 
+### Citation shares differed across recorded gender groups
+
+Citations represented **70.0% of rows labeled M (4,938 of 7,054)** and **62.9% of rows labeled F (1,778 of 2,826)**. The denominator is all records within each group. Differences in stop context and other factors would need to be examined to interpret this gap.
+
+![Citation percentage within each recorded gender group](Images/verified-citation-rates.svg)
+
+### The two accident flags gave different counts
+
+The `Accident` field had **zero “Yes” rows**, while `Contributed To Accident` had **393 “Yes” rows**. “Contributed” in the chart refers to the second field. Check the source definitions and coding before drawing conclusions about crashes.
+
+![Positive counts for the Accident and Contributed To Accident fields](Images/verified-accident-flags.svg)
+
 ## How I verified it
 
-The script counts outcome labels, parses the recorded stop date, and reconciles both totals to the source row count. It also checks the accident fields separately. Every `Accident` value is `No`, while `Contributed To Accident` is `Yes` on **393 rows**. Confirm the field definitions and source quality before interpreting either flag.
+The script counts outcome labels, parses the recorded stop date, and reconciles both totals to the source row count. It computes citation shares using each group’s own row count and tallies each accident field independently.
 
 Run from the repository root with Python 3:
 
