@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="275" viewBox="0 0 800 275">
+<rect width="800" height="275" fill="white"/>
+<text x="20" y="33" font-family="sans-serif" font-size="21" fill="#172c3d">Records by year of stop</text>
+<text x="20" y="72" font-family="sans-serif" font-size="16">2012</text>
+<rect x="160" y="54" width="88" height="25" fill="#28647e"/>
+<text x="260" y="72" font-family="sans-serif" font-size="16">991</text>
+<text x="20" y="112" font-family="sans-serif" font-size="16">2013</text>
+<rect x="160" y="94" width="89" height="25" fill="#28647e"/>
+<text x="261" y="112" font-family="sans-serif" font-size="16">1,011</text>
+<text x="20" y="152" font-family="sans-serif" font-size="16">2014</text>
+<rect x="160" y="134" width="90" height="25" fill="#28647e"/>
+<text x="262" y="152" font-family="sans-serif" font-size="16">1,020</text>
+<text x="20" y="192" font-family="sans-serif" font-size="16">2015</text>
+<rect x="160" y="174" width="76" height="25" fill="#28647e"/>
+<text x="248" y="192" font-family="sans-serif" font-size="16">860</text>
+<text x="20" y="232" font-family="sans-serif" font-size="16">2016</text>
+<rect x="160" y="214" width="530" height="25" fill="#28647e"/>
+<text x="702" y="232" font-family="sans-serif" font-size="16">5,998</text>
+</svg>

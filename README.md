@@ -1,49 +1,45 @@
-![Traffic violations.](Images/Background.jpg)
-The project is about analyzing traffic violation
+# Traffic Violation Analysis | Enforcement Records in Python
 
-## Background
+How were traffic enforcement records classified, and what can this sample support for operational planning? I used Python to summarize recorded outcomes and audit the sample’s time coverage. **Citations made up 68.0% of records, and 2016 contributed 60.7% of the sample.**
 
-Data Description
+[Source sample](Cleaned_Traffic_Violations_DF_10000.csv) · [Verification code](analysis/verify.py) · [Original presentation](T-V%20Final.pptx)
 
-Dataset obtained from data.com about the people who committed traffic violations from 2012 to 2016
+## What I built
 
-Data contents 35 columns and 1,000,000 observations, however, only 10,000 observations and 25 columns have been extracted transformed loaded into Panda dataFrame for analysis and manipulation.
+The original project explored recorded outcomes, driver attributes, time patterns, and classification using pandas, visualization libraries, and scikit-learn. The commented verification script rebuilds the outcome and date charts directly from the checked-in CSV.
 
-The 25 columns are: Belts, Personal, Injury, Property Damage, Fatal, Commercial License HAZMAT, Commercial Vehicle, Alcohol, Work Zone, State, Vehicle Type Year, Make, Model, Color, Violation Type, Charge, Article, Contributed to Accident, Race, Gender, Driver State, Drive City, DL State, Arrest Type.
+## What I found
 
-## Goal:
-The goal is to analyze the data to find insights that can help to reduce traffic and managed police enforcement resources
+### Citations were the most common recorded outcome
 
-## Examples of insights:
-#Q2: How many Female , Male who committed Traffic violation and what type it’s?
-![Who's committed traffic violation and citation](Images/question_2.jpg)
+Of **9,880 rows**, **6,716 were citations (68.0%)**, **2,919 were warnings (29.5%)**, and **245 were ESERO records (2.5%)**. The unit is a CSV row. The file has no stop identifier for counting unique stops.
 
-## Conclusion & Recommendation:
+![Recorded violations by outcome](Images/verified-outcomes.svg)
 
-Data Set has 2750 Female and  6880 Male.
+### The sample is concentrated in 2016
 
-![Distribution of Gender in the dataset](Images/femaleVSmale.png)
-Most committed Traffic violation  was made by males but in percentage terms both males and females committed roughly the same level of violations.
+Stop dates span **January 1, 2012 through December 3, 2016**. The sample contains **5,998 records from 2016**. The earlier years have 860 to 1,020 records each. This imbalance limits comparisons across years and seasons.
 
+![Recorded rows by year of stop](Images/verified-years.svg)
 
+## How I verified it
 
-[](Images/whatRace.jpg)
-Most Traffic violation committed by Black Race White Race come second with 10% differences between the two.
+The script counts outcome labels, parses the recorded stop date, and reconciles both totals to the source row count. It also checks the accident fields separately. Every `Accident` value is `No`, while `Contributed To Accident` is `Yes` on **393 rows**. Confirm the field definitions and source quality before interpreting either flag.
 
+Run from the repository root with Python 3:
 
-[](Images/PieChart_santiationVswarning.png)
-From the data we can establish that the police was not overly harsh as a 3rd of all stoppages let to only a warning being issued rather than a citation.
+```bash
+python analysis/verify.py
+```
 
-We see most violations on Thursday and Friday which might be an indication of work week fatigue kicking in.
+The legacy scripts have reproducibility issues. Two reference unavailable input filenames, the tree experiment has an unterminated string, and the recorded-log experiment scales before splitting. The results above come from the descriptive audit. Classifier performance remains unverified.
 
+## What action it supports
 
-Data regarding race shows that despite popular belief, the police were fair handed with handling violations by people form different race groups.
+Use the outcome mix to frame questions about enforcement workload. For planning by time or location, first obtain complete date coverage and the relevant exposure or activity denominators. Assessing differences in enforcement outcomes across demographic groups requires a defined comparison population and relevant stop context.
 
-Roughly the same percentage of people got citations and warnings with no bias.
+## Original materials
 
-As expected most violation occur at night time when the roads are relatively empty make drivers careless and drive faster than they normally would
-One of most interested facts is all violations committed no one has involved in an accident  !!!!
+[Report](Traffic%20Violation%20Report.docx) · [Presentation](T-V%20Final.pptx) · [Background](Images/Background.jpg) · [Outcome pie chart](Images/PieChart_santiationVswarning.png) · [Gender distribution](Images/femaleVSmale.png) · [Gender and outcome chart](Images/question_2.jpg) · [Race chart](Images/whatRace.jpg) · [Additional graphic](Picture1.png)
 
-Data has four years 2012,13,14,15 and 2016 which was the year violation need more investigation specially all others share the same percentage
-
-Moreover, November and December have most violation presumably because of the holiday session and extra vigilance around this time by the police to discourage drunk driving.
+The original materials document the exploratory work. Use the verified findings above when interpreting the sample.
