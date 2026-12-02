@@ -1,6 +1,6 @@
 # Traffic Violation Analysis | Enforcement Records in Python
 
-How were traffic enforcement records classified, and what can this sample support for operational planning? I used Python to summarize recorded outcomes and audit the sample’s time coverage. **Citations made up 68.0% of records, and 2016 contributed 60.7% of the sample.**
+I built a Python audit of **9,880 traffic enforcement records** to understand the outcome mix and check whether the sample could support comparisons over time. I summarized citations and warnings, checked the date coverage, and reconciled two accident flags. **Citations made up 68.0% of records, and 2016 contributed 60.7% of the sample.**
 
 [Source sample](Cleaned_Traffic_Violations_DF_10000.csv) · [Verification code](analysis/verify.py) · [Original presentation](T-V%20Final.pptx)
 
